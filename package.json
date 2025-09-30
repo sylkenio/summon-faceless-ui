@@ -1,0 +1,38 @@
+{
+  "name": "summon-faceless-ui",
+  "version": "1.0.6",
+  "description": "All Faceless UI components...the gang's all here.",
+  "main": "summon-faceless-ui.js",
+  "bin": {
+    "summon-faceless-ui": "./summon-faceless-ui.js"
+  },
+  "keywords": [
+    "faceless-ui",
+    "react",
+    "ui",
+    "bundle"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sylkenio/summon-faceless-ui.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Jacob Fletcher",
+    "url": "https://github.com/jacobsfletch"
+  },
+  "contributors": [
+    {
+      "name": "Jacob Fletcher",
+      "email": "jacobsfletch@gmail.com",
+      "url": "https://jacobsfletch.com"
+    }
+  ],
+  "funding": [
+    {
+      "type": "individual",
+      "url": "https://github.com/sponsors/jacobsfletch"
+    }
+  ],
+  "homepage": "https://facelessui.com"
+}
